@@ -624,66 +624,6 @@
           "wordCount": 1579,
           "title": "Learn Vector Databases for Beginners – Embeddings, Similarity Search & ChromaDB",
           "imageUrl": "https://i.ytimg.com/vi/lR931Iz8Z6U/maxresdefault.jpg"
-        },
-        {
-          "id": "6ae4a260781c67f55b49b87b",
-          "author": "Kamal Kishore",
-          "description": "Most anti-fraud architectures in enterprise payment workflows evaluate transactions in isolation. When an invoice arrives, an automated rules engine checks it against static thresholds. It checks whet",
-          "link": "https://www.freecodecamp.org/news/how-to-detect-financial-fraud-patterns-with-knowledge-graphs-a-production-guide/",
-          "publishedOn": "2026-10-30T13:57:52.000Z",
-          "wordCount": 5725,
-          "title": "How to Detect Financial Fraud Patterns\nwith Knowledge Graphs: A Production\nGuide",
-          "imageUrl": "https://cdn.hashnode.com/uploads/covers/5e1e335a7a1d3fcc59028c64/223107d3-1947-4c50-aabe-a590e72a2fa9.png"
-        },
-        {
-          "id": "6ae3c06f0e706875cd980c58",
-          "author": "Reetain Raina",
-          "description": "Searched worked in a familiar way for decades: you'd type in your query, get back a list of pages, and choose one to click on. Behind the scenes, Google would find the pages it thought you might want,",
-          "link": "https://www.freecodecamp.org/news/ai-search-visibility/",
-          "publishedOn": "2026-10-29T21:53:51.000Z",
-          "wordCount": 4073,
-          "title": "How AI-Powered Search Works: A Guide for Devs on AI Visibility",
-          "imageUrl": "https://cdn.hashnode.com/uploads/covers/5e1e335a7a1d3fcc59028c64/9cb43c6b-0703-420d-91c1-9ca346083fe0.png"
-        },
-        {
-          "id": "6ae3b3d9439b6aeed8a05ce3",
-          "author": "Beau Carnes",
-          "description": "Understanding how malicious actors infiltrate networks is the first step to building resilient infrastructure. To help developers and aspiring security analysts learn the fundamentals of offensive sec",
-          "link": "https://www.freecodecamp.org/news/learn-real-world-penetration-testing-hands-on-ethical-hacking-crash-course/",
-          "publishedOn": "2026-10-29T21:00:09.000Z",
-          "wordCount": 1558,
-          "title": "Learn Real-World Penetration Testing: Hands-On Ethical Hacking Crash Course",
-          "imageUrl": "https://cdn.hashnode.com/uploads/covers/5f68e7df6dfc523d0a894e7c/11abbf5e-47ed-46e1-8113-d379dd8cc076.png"
-        },
-        {
-          "id": "6ae3b2d30decc8debbe7295b",
-          "author": "Beau Carnes",
-          "description": "Autoregressive token generation is notoriously slow and memory-intensive, especially when you only need a model to make a structured classification or routing decision rather than write out paragraphs",
-          "link": "https://www.freecodecamp.org/news/high-speed-decision-pipelines-jev-and-prefill-only-inference-from-scratch/",
-          "publishedOn": "2026-10-29T20:55:47.000Z",
-          "wordCount": 1456,
-          "title": "High-Speed Decision Pipelines: Jev and Prefill-Only Inference from Scratch",
-          "imageUrl": "https://cdn.hashnode.com/uploads/covers/5f68e7df6dfc523d0a894e7c/ca1c403d-e349-402b-b0d3-31f55b5c08d0.png"
-        },
-        {
-          "id": "6ae3b21e1d8f4b40cfbfe0c7",
-          "author": "Beau Carnes",
-          "description": "Google just released Gemini 4 Argon which is its most capable model designed specifically for complex reasoning, advanced coding, math, and science. To help you get building right away, we just publis",
-          "link": "https://www.freecodecamp.org/news/build-with-gemini-4-argon-fast-track-api-crash-course/",
-          "publishedOn": "2026-10-29T20:52:46.000Z",
-          "wordCount": 1525,
-          "title": "Build with Gemini 4 Argon – Fast-Track API Crash Course",
-          "imageUrl": "https://cdn.hashnode.com/uploads/covers/5f68e7df6dfc523d0a894e7c/5ccbafdd-d917-45ee-9ecf-401511be7d55.jpg"
-        },
-        {
-          "id": "6ae3b10974f6b84b1a460349",
-          "author": "Beau Carnes",
-          "description": "The Model Context Protocol (MCP) helps connect LLMs to external tools, databases, and APIs. But giving AI agents hands and feet to take real-world actions introduces an entirely new attack surface. We",
-          "link": "https://www.freecodecamp.org/news/secure-your-ai-agents-free-model-context-protocol-mcp-security-course/",
-          "publishedOn": "2026-10-29T20:48:09.000Z",
-          "wordCount": 1608,
-          "title": "Secure Your AI Agents – Free Model Context Protocol (MCP) Security Course",
-          "imageUrl": "https://cdn.hashnode.com/uploads/covers/5f68e7df6dfc523d0a894e7c/e9763073-fee0-4569-a772-13af7ce09553.png"
         }
       ]
     }
