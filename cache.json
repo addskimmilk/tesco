@@ -12,6 +12,16 @@
       "siteUrl": "https://css-tricks.com",
       "articles": [
         {
+          "id": "https://css-tricks.com/?p=395601",
+          "author": "Preethi",
+          "description": "When an element tracks a timeline, like a scroll timeline or view timeline, that timeline can drive an animation in any of the parent element’s children or descendants because they’re all in scope. One scroll, many elements.\nCSS timeline-scope: One Scroll, Multiple Carousels originally handwritten and published with love on CSS-Tricks. You should really get the newsletter as well.",
+          "link": "https://css-tricks.com/css-timeline-scope-multiple-carousels/",
+          "publishedOn": "2026-11-30T14:51:09.000Z",
+          "wordCount": 3027,
+          "title": "CSS timeline-scope: One Scroll, Multiple Carousels",
+          "imageUrl": "https://css-tricks.com/wp-content/uploads/2019/12/carousel-slides.png"
+        },
+        {
           "id": "https://css-tricks.com/?p=398761",
           "author": "Geoff Graham",
           "description": "I honestly hadn't thought about \"getting caught\" by light-dark() — particularly when leaning heavily on it for this site — but Martin Underhill explains the user and rendering considerations, making me reflect on my choices as well.\nUsing light-dark() without getting caught out originally handwritten and published with love on CSS-Tricks. You should really get the newsletter as well.",
@@ -214,6 +224,21 @@
       "siteUrl": "https://www.smashingmagazine.com/",
       "articles": [
         {
+          "id": "https://smashingmagazine.com/2026/11/desktop-wallpaper-calendars-december-2026/",
+          "author": "hello@smashingmagazine.com (Cosima Mielke)",
+          "description": "With December just around the corner, how about some new desktop wallpapers to welcome the last month of the year — and the holiday season, if you’re celebrating? Our latest collection has got you covered. Enjoy!",
+          "link": "https://smashingmagazine.com/2026/11/desktop-wallpaper-calendars-december-2026/",
+          "publishedOn": "2026-11-30T10:00:00.000Z",
+          "wordCount": 4698,
+          "title": "A Little Magic In December’s Hustle (2026 Wallpapers Edition)",
+          "enclosure": {
+            "url": "http://archive.smashing.media/assets/344dbf88-fdf9-42bb-adb4-46f01eedd629/a6b9bd64-491c-4be4-bb3e-0295fea6f0c6/dec-19-dear-moon-merry-christmas-preview-opt.png",
+            "length": "0",
+            "type": "image/png"
+          },
+          "imageUrl": "http://archive.smashing.media/assets/344dbf88-fdf9-42bb-adb4-46f01eedd629/a6b9bd64-491c-4be4-bb3e-0295fea6f0c6/dec-19-dear-moon-merry-christmas-preview-opt.png"
+        },
+        {
           "id": "https://smashingmagazine.com/2026/11/online-smashingconf-ai-2027/",
           "author": "hello@smashingmagazine.com (Iris Lješnjanin)",
           "description": "Roll up your sleeves! Meet shiny new [AI 2027 Conference](https://smashingconf.com/ai-2027-conference), a friendly online conference on AI-ready design systems, AI + Figma and AI design patterns. What to expect in 2027 and where teams are getting AI right. [Jump to tickets.](https://smashingconf.com/ai-2027-conference/registration)",
@@ -310,6 +335,26 @@
       "feedUrl": "https://www.freecodecamp.org/news/rss/",
       "siteUrl": "https://www.freecodecamp.org/news/",
       "articles": [
+        {
+          "id": "6b0e018d2cb66b3df319a012",
+          "author": "Sameer Qaiser",
+          "description": "A while ago I decided to build a password generator just to practice some Python. I fired up the editor, put together a script with the random module, and it worked great: if you give it a length, it",
+          "link": "https://www.freecodecamp.org/news/how-to-build-a-secure-password-generator-with-python/",
+          "publishedOn": "2026-11-30T23:06:53.000Z",
+          "wordCount": 2187,
+          "title": "How to Build a Secure Password Generator with Python",
+          "imageUrl": "https://cdn.hashnode.com/uploads/covers/5e1e335a7a1d3fcc59028c64/7a9cfcd2-adac-49c4-a097-ec862953ab5b.png"
+        },
+        {
+          "id": "6b0d8efba84f8b699f29755c",
+          "author": "Abanoub Kerols",
+          "description": "Authentication is one of those topics that seems like it would be simple. A user submits a username and password, the server verifies the credentials, and the application returns a token. But a secure",
+          "link": "https://www.freecodecamp.org/news/how-to-build-a-production-ready-authentication-authorization-system-with-angular-and-nestjs/",
+          "publishedOn": "2026-11-30T14:58:03.000Z",
+          "wordCount": 16358,
+          "title": "How to Build a Production-Ready Authentication & Authorization System with Angular and NestJS",
+          "imageUrl": "https://cdn.hashnode.com/uploads/covers/5e1e335a7a1d3fcc59028c64/adb9ee17-68b0-475e-ab46-6e023aa1cf7d.png"
+        },
         {
           "id": "6b0740e9d9c19e6e465e6cbf",
           "author": "Shradha Puri",
