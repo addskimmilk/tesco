@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
     <id>https://addskimmilk.github.io/tesco/index.html</id>
     <title>osmos::feed</title>
-    <updated>2026-12-05T05:03:33.771Z</updated>
+    <updated>2026-12-06T04:44:08.302Z</updated>
     <generator>osmosfeed 1.15.1</generator>
     <link rel="alternate" href="https://addskimmilk.github.io/tesco/index.html"/>
     <link rel="self" href="https://addskimmilk.github.io/tesco/feed.atom"/>
@@ -614,36 +614,6 @@ CSS-Tricks, Version 20 originally handwritten and published with love on CSS-Tri
 RSS Club: CSS-Tricks Redesign Preview originally handwritten and published with love on CSS-Tricks. You should really get the newsletter as well.]]></summary>
         <author>
             <name>Geoff Graham</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Godot 4 Roguelike Course – Build a Complete Top-Down Action Game]]></title>
-        <id>6aedfb097070ca4b7e00e608</id>
-        <link href="https://www.freecodecamp.org/news/godot-4-roguelike-course-build-a-complete-top-down-action-game/"/>
-        <updated>2026-11-06T16:06:33.000Z</updated>
-        <summary type="html"><![CDATA[A top-down action roguelite only works when combat feels sharp, rooms feel connected, and every run asks you to trade power for risk. Godot 4 has the tools for that, but most tutorials stop before tho]]></summary>
-        <author>
-            <name>Beau Carnes</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[A New Community For In-House UX People]]></title>
-        <id>https://smashingmagazine.com/2026/11/ux-insiders-community-in-house-ux-people/</id>
-        <link href="https://smashingmagazine.com/2026/11/ux-insiders-community-in-house-ux-people/"/>
-        <updated>2026-11-06T08:00:00.000Z</updated>
-        <summary type="html"><![CDATA[We’ve been working on something new! We’ve teamed up for a **new small community** for people doing UX-inside organizations — with weekly calls and a shared library of the business cases, templates, and research plans that have actually worked for other folks. [Jump to details](https://uxinsiders.boagworld.com/).]]></summary>
-        <author>
-            <name>hello@smashingmagazine.com (Paul Boag)</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[How to Use shadcn/ui in React Native Applications [Full Handbook]]]></title>
-        <id>6aecb9efa7a2ab6fb8e3fe94</id>
-        <link href="https://www.freecodecamp.org/news/how-to-use-shadcn-ui-in-react-native-applications-full-handbook/"/>
-        <updated>2026-11-05T17:16:30.000Z</updated>
-        <summary type="html"><![CDATA[If you've built a couple of React Native apps, the following probably feels familiar. You start with a colors.ts file and a simple Button component. Everything looks fine at first. Then the design cha]]></summary>
-        <author>
-            <name>Ajay Patel</name>
         </author>
     </entry>
 </feed>
