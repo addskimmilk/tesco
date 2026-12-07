@@ -205,16 +205,6 @@
             "type": "video/mp4"
           },
           "imageUrl": "https://css-tricks.com/wp-content/uploads/2026/11/screenshot.png"
-        },
-        {
-          "id": "https://css-tricks.com/?p=397890",
-          "author": "Geoff Graham",
-          "description": "Hey you wonderful RSS subscribers! We just soft-pushed a site redesign and wanted to give ya'll the first heads-up. A full write-up is coming but here are the high-level details.\nRSS Club: CSS-Tricks Redesign Preview originally handwritten and published with love on CSS-Tricks. You should really get the newsletter as well.",
-          "link": "https://css-tricks.com/css-tricks-redesign-preview/",
-          "publishedOn": "2026-11-06T18:52:59.000Z",
-          "wordCount": 2007,
-          "title": "RSS Club: CSS-Tricks Redesign Preview",
-          "imageUrl": "https://css-tricks.com/wp-content/uploads/2026/11/screenshot.png"
         }
       ]
     },
@@ -634,16 +624,6 @@
           "wordCount": 5200,
           "title": "What Happens When You Upload a Large File & Generate a Temporary Download Link",
           "imageUrl": "https://cdn.hashnode.com/uploads/covers/5fc16e412cae9c5b190b6cdd/5ab5b73d-ffb5-4c71-91b7-648b69bb79b7.png"
-        },
-        {
-          "id": "6aee2d6e123f77519047915d",
-          "author": "Bhavin Sheth",
-          "description": "PDF files are commonly used to share presentations, scripts, reports, lesson materials, comic pages, and other visual documents. But reviewing a long PDF page by page can take time, especially when so",
-          "link": "https://www.freecodecamp.org/news/build-pdf-storyboard-generator-javascript/",
-          "publishedOn": "2026-11-06T19:41:34.000Z",
-          "wordCount": 14122,
-          "title": "How to Build a PDF Storyboard Generator Using JavaScript",
-          "imageUrl": "https://cdn.hashnode.com/uploads/covers/5e1e335a7a1d3fcc59028c64/e8109e42-db7b-4690-9d2b-2be82ab57943.png"
         }
       ]
     }

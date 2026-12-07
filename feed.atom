@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
     <id>https://addskimmilk.github.io/tesco/index.html</id>
     <title>osmos::feed</title>
-    <updated>2026-12-06T04:44:08.302Z</updated>
+    <updated>2026-12-07T05:01:59.321Z</updated>
     <generator>osmosfeed 1.15.1</generator>
     <link rel="alternate" href="https://addskimmilk.github.io/tesco/index.html"/>
     <link rel="self" href="https://addskimmilk.github.io/tesco/feed.atom"/>
@@ -591,27 +591,6 @@ CSS Optimization: Is Using Declarations Just Once (UDJO) Still Effective Today? 
         <updated>2026-11-09T15:49:48.000Z</updated>
         <summary type="html"><![CDATA[Things look a little different around here? I hope so because we just pushed a site redesign! Here's everything new with the 20th(!!) version of CSS-Tricks.
 CSS-Tricks, Version 20 originally handwritten and published with love on CSS-Tricks. You should really get the newsletter as well.]]></summary>
-        <author>
-            <name>Geoff Graham</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[How to Build a PDF Storyboard Generator Using JavaScript]]></title>
-        <id>6aee2d6e123f77519047915d</id>
-        <link href="https://www.freecodecamp.org/news/build-pdf-storyboard-generator-javascript/"/>
-        <updated>2026-11-06T19:41:34.000Z</updated>
-        <summary type="html"><![CDATA[PDF files are commonly used to share presentations, scripts, reports, lesson materials, comic pages, and other visual documents. But reviewing a long PDF page by page can take time, especially when so]]></summary>
-        <author>
-            <name>Bhavin Sheth</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[RSS Club: CSS-Tricks Redesign Preview]]></title>
-        <id>https://css-tricks.com/?p=397890</id>
-        <link href="https://css-tricks.com/css-tricks-redesign-preview/"/>
-        <updated>2026-11-06T18:52:59.000Z</updated>
-        <summary type="html"><![CDATA[Hey you wonderful RSS subscribers! We just soft-pushed a site redesign and wanted to give ya'll the first heads-up. A full write-up is coming but here are the high-level details.
-RSS Club: CSS-Tricks Redesign Preview originally handwritten and published with love on CSS-Tricks. You should really get the newsletter as well.]]></summary>
         <author>
             <name>Geoff Graham</name>
         </author>
