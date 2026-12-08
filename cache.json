@@ -12,6 +12,16 @@
       "siteUrl": "https://css-tricks.com",
       "articles": [
         {
+          "id": "https://css-tricks.com/?p=398876",
+          "author": "Temani Afif",
+          "description": "In case you missed it, we got a new random()! Follow along to master this new CSS feature while creating cool shapes!\nLet’s Create random() CSS Shapes originally handwritten and published with love on CSS-Tricks. You should really get the newsletter as well.",
+          "link": "https://css-tricks.com/random-css-shapes/",
+          "publishedOn": "2026-12-07T15:08:32.000Z",
+          "wordCount": 3965,
+          "title": "Let’s Create random() CSS Shapes",
+          "imageUrl": "https://css-tricks.com/wp-content/uploads/2026/12/blue-gradient-wavy-edge.png"
+        },
+        {
           "id": "https://css-tricks.com/?p=398723",
           "author": "Daniel Schwarz",
           "description": "What does text-overflow: <string> do, exactly? Well, text-overflow: ellipsis adds an ellipsis (…) to the end of the line box, replacing however many characters it takes up. \nStrings in text-overflow: A Win for Truncated Text! originally handwritten and published with love on CSS-Tricks. You should really get the newsletter as well.",
@@ -295,6 +305,36 @@
       "feedUrl": "https://www.freecodecamp.org/news/rss/",
       "siteUrl": "https://www.freecodecamp.org/news/",
       "articles": [
+        {
+          "id": "6b1738fad14f0ce59994ecc5",
+          "author": "Karan Pratap Singh",
+          "description": "When you run docker run alpine sh, it feels like you just booted into a tiny virtual machine. You get a new hostname, a new filesystem, the shell is PID 1, and the rest of your system seems to have di",
+          "link": "https://www.freecodecamp.org/news/how-to-build-a-container-runtime-in-go/",
+          "publishedOn": "2026-12-07T22:53:45.000Z",
+          "wordCount": 8054,
+          "title": "How to Build a Container Runtime in Go",
+          "imageUrl": "https://cdn.freecodecamp.org/platform/universal/fcc_meta_1920X1080-indigo.png"
+        },
+        {
+          "id": "6b16c8faf6b7d6fe39c7f860",
+          "author": "Daria Filozop",
+          "description": "Hi! I'm Daria, and I'm back with another data visualization pet project. In my previous tutorial, I built a university ranking dashboard that you can check out here. This time, I wanted to try somethi",
+          "link": "https://www.freecodecamp.org/news/how-to-build-a-retro-dashboard-with-webdatarocks-highcharts-and-pure-css/",
+          "publishedOn": "2026-12-07T14:55:53.000Z",
+          "wordCount": 4143,
+          "title": "How to Build a Retro Dashboard with WebDataRocks, Highcharts, and Pure CSS",
+          "imageUrl": "https://cdn.hashnode.com/uploads/covers/5e1e335a7a1d3fcc59028c64/b6238f75-cd64-491c-ba68-63193cf2004e.png"
+        },
+        {
+          "id": "6b16c80352129e28ee2b8462",
+          "author": "Furqan Ashraf",
+          "description": "If you own a domain that sends email, whether it's for a company, an app that sends password resets and receipts, or a personal website, DMARC is one way to keep email that pretends to come from your",
+          "link": "https://www.freecodecamp.org/news/dmarc-rfc-9989-changes/",
+          "publishedOn": "2026-12-07T14:51:47.000Z",
+          "wordCount": 6986,
+          "title": "What Changed in DMARC in 2026? How to Update Your Records for RFC 9989",
+          "imageUrl": "https://cdn.hashnode.com/uploads/covers/5e1e335a7a1d3fcc59028c64/35108b2f-fd6f-4ec5-bdd6-e4b8478af772.png"
+        },
         {
           "id": "6b12e984073299abb7ab6515",
           "author": "Shubham Katara",
