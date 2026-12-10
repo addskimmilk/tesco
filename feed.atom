@@ -2,10 +2,41 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
     <id>https://addskimmilk.github.io/tesco/index.html</id>
     <title>osmos::feed</title>
-    <updated>2026-12-09T08:25:25.851Z</updated>
+    <updated>2026-12-10T11:56:44.481Z</updated>
     <generator>osmosfeed 1.15.1</generator>
     <link rel="alternate" href="https://addskimmilk.github.io/tesco/index.html"/>
     <link rel="self" href="https://addskimmilk.github.io/tesco/feed.atom"/>
+    <entry>
+        <title type="html"><![CDATA[Build AI Agents from Scratch with JavaScript]]></title>
+        <id>6b1992efc43d132532901243</id>
+        <link href="https://www.freecodecamp.org/news/build-ai-agents-from-scratch-with-javascript/"/>
+        <updated>2026-12-09T17:42:07.000Z</updated>
+        <summary type="html"><![CDATA[An AI agent is a model that can request actions, plus your code, which runs those actions in a loop until the task is done. In this course, that loop is written by hand with the OpenAI API and no fram]]></summary>
+        <author>
+            <name>Beau Carnes</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[7 CSS Features I Use For Writing Concise Code]]></title>
+        <id>https://css-tricks.com/?p=396696</id>
+        <link href="https://css-tricks.com/7-css-features-for-concise-code/"/>
+        <updated>2026-12-09T15:05:36.000Z</updated>
+        <summary type="html"><![CDATA[A few modern CSS rules — or at least modern ways of using existing ones — I have found that make my CSS cleaner and more concise in 2026 than previous approaches I’ve relied on in the past.
+7 CSS Features I Use For Writing Concise Code originally handwritten and published with love on CSS-Tricks. You should really get the newsletter as well.]]></summary>
+        <author>
+            <name>Preethi</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Meet Maturing Design Systems, A Brand-New Smashing Book]]></title>
+        <id>https://smashingmagazine.com/2026/12/maturing-design-systems-pre-release/</id>
+        <link href="https://smashingmagazine.com/2026/12/maturing-design-systems-pre-release/"/>
+        <updated>2026-12-09T11:00:00.000Z</updated>
+        <summary type="html"><![CDATA[Meet our brand-new book, “Maturing Design Systems.” Ben Callahan pulls from years of experience building and consulting on design systems to create a framework for growth and stability. Pre-order the print edition or get the eBook right away.]]></summary>
+        <author>
+            <name>hello@smashingmagazine.com (Cosima Mielke)</name>
+        </author>
+    </entry>
     <entry>
         <title type="html"><![CDATA[How to Manage Context for Long-Running AI Agents]]></title>
         <id>6b1855f7be1b12ad83f67867</id>
@@ -674,37 +705,6 @@ Beyond 12 Columns: Designing Layouts With Personality originally handwritten and
         <summary type="html"><![CDATA[An AI feature can save users time on a task, only for them to spend it checking the results. This practical audit helps product teams decide where AI earns its place and what users need to verify its output.]]></summary>
         <author>
             <name>hello@smashingmagazine.com (Victor Yocco)</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[CSS Optimization: Is Using Declarations Just Once (UDJO) Still Effective Today?]]></title>
-        <id>https://css-tricks.com/?p=396572</id>
-        <link href="https://css-tricks.com/css-using-declarations-just-once/"/>
-        <updated>2026-11-10T16:42:18.000Z</updated>
-        <summary type="html"><![CDATA[Is the technique inspired by the DRY principle by identifying and reducing (if not eliminating) CSS declaration repetition still a relevant optimization strategy?
-CSS Optimization: Is Using Declarations Just Once (UDJO) Still Effective Today? originally handwritten and published with love on CSS-Tricks. You should really get the newsletter as well.]]></summary>
-        <author>
-            <name>Jens Oliver Meiert</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Learn Agentic Coding with Codex & AI Coding Agents]]></title>
-        <id>6af33ff6e6a1d476dd025c20</id>
-        <link href="https://www.freecodecamp.org/news/learn-agentic-coding-with-codex-ai-coding-agents/"/>
-        <updated>2026-11-10T16:01:58.000Z</updated>
-        <summary type="html"><![CDATA[AI coding agents such as Codex read your codebase, edit multiple files, and run commands and tests while they work through larger tasks with you. In Codex, an AGENTS.md file holds persistent instructi]]></summary>
-        <author>
-            <name>Beau Carnes</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[What Happens When You Upload a Large File & Generate a Temporary Download Link]]></title>
-        <id>6af31a20042fa071f004461c</id>
-        <link href="https://www.freecodecamp.org/news/how-file-transfer-services-work/"/>
-        <updated>2026-11-10T13:20:32.000Z</updated>
-        <summary type="html"><![CDATA[Sending a 5 GB video file might seem simple. You select the file, click Upload, wait for the progress bar to finish, and share a link with someone. But there are several things happening in the backgr]]></summary>
-        <author>
-            <name>Reetain Raina</name>
         </author>
     </entry>
 </feed>
