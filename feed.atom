@@ -2,10 +2,21 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
     <id>https://addskimmilk.github.io/tesco/index.html</id>
     <title>osmos::feed</title>
-    <updated>2026-12-10T11:56:44.481Z</updated>
+    <updated>2026-12-11T12:41:49.262Z</updated>
     <generator>osmosfeed 1.15.1</generator>
     <link rel="alternate" href="https://addskimmilk.github.io/tesco/index.html"/>
     <link rel="self" href="https://addskimmilk.github.io/tesco/feed.atom"/>
+    <entry>
+        <title type="html"><![CDATA[::highlight()]]></title>
+        <id>https://css-tricks.com/?page_id=394722</id>
+        <link href="https://css-tricks.com/almanac/pseudo-selectors/h/highlight/"/>
+        <updated>2026-12-10T15:11:28.000Z</updated>
+        <summary type="html"><![CDATA[The ::highlight() pseudo-element applies custom highlighting styles to specific text or text fragments on the page.
+::highlight() originally handwritten and published with love on CSS-Tricks. You should really get the newsletter as well.]]></summary>
+        <author>
+            <name>Sunkanmi Fafowora</name>
+        </author>
+    </entry>
     <entry>
         <title type="html"><![CDATA[Build AI Agents from Scratch with JavaScript]]></title>
         <id>6b1992efc43d132532901243</id>

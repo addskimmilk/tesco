@@ -12,6 +12,16 @@
       "siteUrl": "https://css-tricks.com",
       "articles": [
         {
+          "id": "https://css-tricks.com/?page_id=394722",
+          "author": "Sunkanmi Fafowora",
+          "description": "The ::highlight() pseudo-element applies custom highlighting styles to specific text or text fragments on the page.\n::highlight() originally handwritten and published with love on CSS-Tricks. You should really get the newsletter as well.",
+          "link": "https://css-tricks.com/almanac/pseudo-selectors/h/highlight/",
+          "publishedOn": "2026-12-10T15:11:28.000Z",
+          "wordCount": 3467,
+          "title": "::highlight()",
+          "imageUrl": "https://css-tricks.com/wp-content/uploads/2026/11/css-tricks-gradient-logo-default.webp"
+        },
+        {
           "id": "https://css-tricks.com/?p=396696",
           "author": "Preethi",
           "description": "A few modern CSS rules — or at least modern ways of using existing ones — I have found that make my CSS cleaner and more concise in 2026 than previous approaches I’ve relied on in the past.\n7 CSS Features I Use For Writing Concise Code originally handwritten and published with love on CSS-Tricks. You should really get the newsletter as well.",
