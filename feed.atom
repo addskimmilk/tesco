@@ -2,10 +2,41 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
     <id>https://addskimmilk.github.io/tesco/index.html</id>
     <title>osmos::feed</title>
-    <updated>2026-12-11T12:41:49.262Z</updated>
+    <updated>2026-12-12T12:52:35.246Z</updated>
     <generator>osmosfeed 1.15.1</generator>
     <link rel="alternate" href="https://addskimmilk.github.io/tesco/index.html"/>
     <link rel="self" href="https://addskimmilk.github.io/tesco/feed.atom"/>
+    <entry>
+        <title type="html"><![CDATA[Weight Space Programming Explained]]></title>
+        <id>6b1c2d8c4c030a962e79ea46</id>
+        <link href="https://www.freecodecamp.org/news/weight-space-programming-explained/"/>
+        <updated>2026-12-11T17:06:20.000Z</updated>
+        <summary type="html"><![CDATA[On November 2, 2026, 4 researchers at MIT CSAIL published a blog post with a bold title: "Sparks of Weight-Space Programming: LLMs can natively read & write neural network weights". This title is hard]]></summary>
+        <author>
+            <name>ishaan gupta</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Styling <audio> and <video> with CSS]]></title>
+        <id>https://css-tricks.com/?p=398648</id>
+        <link href="https://css-tricks.com/styling-audio-video-css/"/>
+        <updated>2026-12-11T14:41:32.000Z</updated>
+        <summary type="html"><![CDATA[We style our images with CSS, obviously. But what about styling videos? Or audio? Declan Chidlow dives into the tricky terrain that is styling audio and video in CSS.
+Styling <audio> and <video> with CSS originally handwritten and published with love on CSS-Tricks. You should really get the newsletter as well.]]></summary>
+        <author>
+            <name>Declan Chidlow</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[The Secret Of Tomorrow: Moving Beyond Flat Design To Interactive Experiences]]></title>
+        <id>https://smashingmagazine.com/2026/12/moving-beyond-flat-design-interactive-experiences/</id>
+        <link href="https://smashingmagazine.com/2026/12/moving-beyond-flat-design-interactive-experiences/"/>
+        <updated>2026-12-11T08:00:00.000Z</updated>
+        <summary type="html"><![CDATA[UI design keeps evolving, and each new trend changes how interfaces look, feel, and behave. From skeuomorphism and flat design to neumorphism, glassmorphism, and Apple’s Liquid Glass, explore where different styles work best and how to combine their strengths to make interfaces more engaging and accessible.]]></summary>
+        <author>
+            <name>hello@smashingmagazine.com (Soumyo Chaki)</name>
+        </author>
+    </entry>
     <entry>
         <title type="html"><![CDATA[::highlight()]]></title>
         <id>https://css-tricks.com/?page_id=394722</id>
@@ -695,27 +726,6 @@ Staggering Scroll-Driven Animations with animation-range-start originally handwr
         <summary type="html"><![CDATA[Before anyone films a video, shoots an ad or draws the final pages of a comic, someone usually sketches the plan as a storyboard: one picture per shot, in order, with a short note about what happens a]]></summary>
         <author>
             <name>Bhavin Sheth</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Beyond 12 Columns: Designing Layouts With Personality]]></title>
-        <id>https://css-tricks.com/?p=397598</id>
-        <link href="https://css-tricks.com/beyond-12-columns/"/>
-        <updated>2026-11-12T16:06:55.000Z</updated>
-        <summary type="html"><![CDATA[Too many websites look alike. They use familiar layouts, repeat the same patterns, and often leave little impression once you’ve moved on. Andy Clarke explores how understanding a company’s story can lead to more distinctive designs, using modular and compound grids to create layouts with character.
-Beyond 12 Columns: Designing Layouts With Personality originally handwritten and published with love on CSS-Tricks. You should really get the newsletter as well.]]></summary>
-        <author>
-            <name>Andy Clarke</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Should You Actually Add AI To That? A Four-Question Audit For Product Teams]]></title>
-        <id>https://smashingmagazine.com/2026/11/should-you-add-ai-audit-product-teams/</id>
-        <link href="https://smashingmagazine.com/2026/11/should-you-add-ai-audit-product-teams/"/>
-        <updated>2026-11-12T10:00:00.000Z</updated>
-        <summary type="html"><![CDATA[An AI feature can save users time on a task, only for them to spend it checking the results. This practical audit helps product teams decide where AI earns its place and what users need to verify its output.]]></summary>
-        <author>
-            <name>hello@smashingmagazine.com (Victor Yocco)</name>
         </author>
     </entry>
 </feed>
