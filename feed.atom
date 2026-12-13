@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
     <id>https://addskimmilk.github.io/tesco/index.html</id>
     <title>osmos::feed</title>
-    <updated>2026-12-12T12:52:35.246Z</updated>
+    <updated>2026-12-13T10:41:26.630Z</updated>
     <generator>osmosfeed 1.15.1</generator>
     <link rel="alternate" href="https://addskimmilk.github.io/tesco/index.html"/>
     <link rel="self" href="https://addskimmilk.github.io/tesco/feed.atom"/>
@@ -685,47 +685,6 @@ Staggering Scroll-Driven Animations with animation-range-start originally handwr
         <summary type="html"><![CDATA[GLM-5.3-Flash combines linear and sparse attention, a mixture-of-experts design, and manifold constrained hyperconnections. A scaled-down version with 25 million parameters can be built in Python and]]></summary>
         <author>
             <name>Beau Carnes</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[10 Big Ol’ 2027 Black Friday Deals]]></title>
-        <id>https://css-tricks.com/?p=397800</id>
-        <link href="https://css-tricks.com/2027-front-end-black-friday-deals/"/>
-        <updated>2026-11-13T14:05:24.000Z</updated>
-        <summary type="html"><![CDATA[A big ol' roundup of Black Friday deals on front-end courses from the best independent publishers and educators in the business.
-10 Big Ol’ 2027 Black Friday Deals originally handwritten and published with love on CSS-Tricks. You should really get the newsletter as well.]]></summary>
-        <author>
-            <name>Geoff Graham</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[How to Speed Up CI in the Age of AI-Written Code]]></title>
-        <id>6af7069e2028f50f83240511</id>
-        <link href="https://www.freecodecamp.org/news/speed-up-ci-in-the-age-of-ai-written-code/"/>
-        <updated>2026-11-13T12:46:22.000Z</updated>
-        <summary type="html"><![CDATA[Coding agents now write code faster than most CI pipelines can check it. In April 2026, GitHub COO Kyle Daigle said that his platform was handling 275 million commits a week, on pace for 14 billion in]]></summary>
-        <author>
-            <name>Manish Shivanandhan</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Schema Drift vs. Semantic Drift in Data Pipelines]]></title>
-        <id>6af6f326f94aa3564f351d31</id>
-        <link href="https://www.freecodecamp.org/news/schema-drift-vs-semantic-drift-in-data-pipelines/"/>
-        <updated>2026-11-13T11:23:18.000Z</updated>
-        <summary type="html"><![CDATA[When a column is removed from a source database or dataset, the next pipeline run usually fails, making the problem easy to detect. But when a field keeps the same name and data type but its meaning c]]></summary>
-        <author>
-            <name>Yemi Ojedapo</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[How to Build a Browser-Based Image Storyboard to PDF Tool Using JavaScript]]></title>
-        <id>6af6ea1b6758a8ccb76659d6</id>
-        <link href="https://www.freecodecamp.org/news/build-image-storyboard-to-pdf-tool-javascript/"/>
-        <updated>2026-11-13T10:44:43.000Z</updated>
-        <summary type="html"><![CDATA[Before anyone films a video, shoots an ad or draws the final pages of a comic, someone usually sketches the plan as a storyboard: one picture per shot, in order, with a short note about what happens a]]></summary>
-        <author>
-            <name>Bhavin Sheth</name>
         </author>
     </entry>
 </feed>

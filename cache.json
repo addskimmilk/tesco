@@ -220,16 +220,6 @@
           "wordCount": 3732,
           "title": "Staggering Scroll-Driven Animations with animation-range-start",
           "imageUrl": "https://css-tricks.com/wp-content/uploads/2019/06/staggered-items.png"
-        },
-        {
-          "id": "https://css-tricks.com/?p=397800",
-          "author": "Geoff Graham",
-          "description": "A big ol' roundup of Black Friday deals on front-end courses from the best independent publishers and educators in the business.\n10 Big Ol’ 2027 Black Friday Deals originally handwritten and published with love on CSS-Tricks. You should really get the newsletter as well.",
-          "link": "https://css-tricks.com/2027-front-end-black-friday-deals/",
-          "publishedOn": "2026-11-13T14:05:24.000Z",
-          "wordCount": 2916,
-          "title": "10 Big Ol’ 2027 Black Friday Deals",
-          "imageUrl": "https://css-tricks.com/wp-content/uploads/2022/11/education-brackets.jpg"
         }
       ]
     },
@@ -729,36 +719,6 @@
           "wordCount": 1661,
           "title": "Build and Train a GLM-5.3-Flash Model From Scratch with Python",
           "imageUrl": "https://i.ytimg.com/vi/-gfgQfw2g_E/maxresdefault.jpg"
-        },
-        {
-          "id": "6af7069e2028f50f83240511",
-          "author": "Manish Shivanandhan",
-          "description": "Coding agents now write code faster than most CI pipelines can check it. In April 2026, GitHub COO Kyle Daigle said that his platform was handling 275 million commits a week, on pace for 14 billion in",
-          "link": "https://www.freecodecamp.org/news/speed-up-ci-in-the-age-of-ai-written-code/",
-          "publishedOn": "2026-11-13T12:46:22.000Z",
-          "wordCount": 3253,
-          "title": "How to Speed Up CI in the Age of AI-Written Code",
-          "imageUrl": "https://cdn.hashnode.com/uploads/covers/5fc16e412cae9c5b190b6cdd/d1609f3b-9a5c-402f-b04d-30349dd2e10e.png"
-        },
-        {
-          "id": "6af6f326f94aa3564f351d31",
-          "author": "Yemi Ojedapo",
-          "description": "When a column is removed from a source database or dataset, the next pipeline run usually fails, making the problem easy to detect. But when a field keeps the same name and data type but its meaning c",
-          "link": "https://www.freecodecamp.org/news/schema-drift-vs-semantic-drift-in-data-pipelines/",
-          "publishedOn": "2026-11-13T11:23:18.000Z",
-          "wordCount": 6311,
-          "title": "Schema Drift vs. Semantic Drift in Data Pipelines",
-          "imageUrl": "https://cdn.hashnode.com/uploads/covers/5e1e335a7a1d3fcc59028c64/ae47b7ae-2c13-49b9-bad7-a20a28edbecb.png"
-        },
-        {
-          "id": "6af6ea1b6758a8ccb76659d6",
-          "author": "Bhavin Sheth",
-          "description": "Before anyone films a video, shoots an ad or draws the final pages of a comic, someone usually sketches the plan as a storyboard: one picture per shot, in order, with a short note about what happens a",
-          "link": "https://www.freecodecamp.org/news/build-image-storyboard-to-pdf-tool-javascript/",
-          "publishedOn": "2026-11-13T10:44:43.000Z",
-          "wordCount": 9808,
-          "title": "How to Build a Browser-Based Image Storyboard to PDF Tool Using JavaScript",
-          "imageUrl": "https://cdn.hashnode.com/uploads/covers/5fc16e412cae9c5b190b6cdd/eb2e1525-11db-47ef-a27c-b0672184efe8.png"
         }
       ]
     }
