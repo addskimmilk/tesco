@@ -709,16 +709,6 @@
           "wordCount": 8170,
           "title": "How to Build a Translator with Chrome’s Built-In AI",
           "imageUrl": "https://cdn.hashnode.com/uploads/covers/5fc16e412cae9c5b190b6cdd/1d251ce9-4e88-476b-9a54-0face0578c19.png"
-        },
-        {
-          "id": "6af88630044134836d5c4f7d",
-          "author": "Beau Carnes",
-          "description": "GLM-5.3-Flash combines linear and sparse attention, a mixture-of-experts design, and manifold constrained hyperconnections. A scaled-down version with 25 million parameters can be built in Python and",
-          "link": "https://www.freecodecamp.org/news/build-and-train-a-glm-53-flash-model-from-scratch-with-python/",
-          "publishedOn": "2026-11-14T16:02:56.000Z",
-          "wordCount": 1661,
-          "title": "Build and Train a GLM-5.3-Flash Model From Scratch with Python",
-          "imageUrl": "https://i.ytimg.com/vi/-gfgQfw2g_E/maxresdefault.jpg"
         }
       ]
     }
