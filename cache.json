@@ -230,16 +230,6 @@
           "wordCount": 3996,
           "title": "When Everything Has Changed, What Do We Do Next?",
           "imageUrl": "https://css-tricks.com/wp-content/uploads/2018/06/brain-gears.png"
-        },
-        {
-          "id": "https://css-tricks.com/?p=395816",
-          "author": "Lee Meyer",
-          "description": "Imagine a CSS karaoke machine that displays a ball bouncing on text that incrementally highlights, based on progress through via speech recognition and running that kind of animation as a single predictable, holistic effect driven by one progress value.\nStaggering Scroll-Driven Animations with animation-range-start originally handwritten and published with love on CSS-Tricks. You should really get the newsletter as well.",
-          "link": "https://css-tricks.com/staggering-scroll-driven-animations-with-animation-range-start/",
-          "publishedOn": "2026-11-16T16:47:05.000Z",
-          "wordCount": 3732,
-          "title": "Staggering Scroll-Driven Animations with animation-range-start",
-          "imageUrl": "https://css-tricks.com/wp-content/uploads/2019/06/staggered-items.png"
         }
       ]
     },
@@ -375,6 +365,16 @@
       "feedUrl": "https://www.freecodecamp.org/news/rss/",
       "siteUrl": "https://www.freecodecamp.org/news/",
       "articles": [
+        {
+          "id": "6b21921bbf48f6d0600fc926",
+          "author": "Rohit Lakhotia",
+          "description": "Let's say you've just launched a public API. Your traffic is steady and everything is working as you expect. Then one consumer of the API keeps calling it in a loop. Within a few minutes, it's sending",
+          "link": "https://www.freecodecamp.org/news/how-rate-limiting-works-token-bucket-leaky-bucket-and-sliding-window-explained/",
+          "publishedOn": "2026-12-15T19:16:43.000Z",
+          "wordCount": 5769,
+          "title": "How Rate Limiting Works: Token Bucket, Leaky Bucket, and Sliding Window Explained",
+          "imageUrl": "https://cdn.hashnode.com/uploads/covers/5e1e335a7a1d3fcc59028c64/6205892b-6126-46ca-8dee-55b59f6f89da.png"
+        },
         {
           "id": "6b208df72dc25ad043ca9864",
           "author": "Samuel Emediong Thomas",

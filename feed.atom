@@ -2,10 +2,20 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
     <id>https://addskimmilk.github.io/tesco/index.html</id>
     <title>osmos::feed</title>
-    <updated>2026-12-15T17:29:23.724Z</updated>
+    <updated>2026-12-16T10:30:28.896Z</updated>
     <generator>osmosfeed 1.15.1</generator>
     <link rel="alternate" href="https://addskimmilk.github.io/tesco/index.html"/>
     <link rel="self" href="https://addskimmilk.github.io/tesco/feed.atom"/>
+    <entry>
+        <title type="html"><![CDATA[How Rate Limiting Works: Token Bucket, Leaky Bucket, and Sliding Window Explained]]></title>
+        <id>6b21921bbf48f6d0600fc926</id>
+        <link href="https://www.freecodecamp.org/news/how-rate-limiting-works-token-bucket-leaky-bucket-and-sliding-window-explained/"/>
+        <updated>2026-12-15T19:16:43.000Z</updated>
+        <summary type="html"><![CDATA[Let's say you've just launched a public API. Your traffic is steady and everything is working as you expect. Then one consumer of the API keeps calling it in a loop. Within a few minutes, it's sending]]></summary>
+        <author>
+            <name>Rohit Lakhotia</name>
+        </author>
+    </entry>
     <entry>
         <title type="html"><![CDATA[frame-sizing]]></title>
         <id>https://css-tricks.com/?page_id=399644</id>
@@ -716,17 +726,6 @@ When Everything Has Changed, What Do We Do Next? originally handwritten and publ
         <summary type="html"><![CDATA[Most translation features work the same way. The user types text, your app sends it to a translation API, and the API sends a translation back. That works, but every request adds cost and latency, and]]></summary>
         <author>
             <name>David Aniebo</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Staggering Scroll-Driven Animations with animation-range-start]]></title>
-        <id>https://css-tricks.com/?p=395816</id>
-        <link href="https://css-tricks.com/staggering-scroll-driven-animations-with-animation-range-start/"/>
-        <updated>2026-11-16T16:47:05.000Z</updated>
-        <summary type="html"><![CDATA[Imagine a CSS karaoke machine that displays a ball bouncing on text that incrementally highlights, based on progress through via speech recognition and running that kind of animation as a single predictable, holistic effect driven by one progress value.
-Staggering Scroll-Driven Animations with animation-range-start originally handwritten and published with love on CSS-Tricks. You should really get the newsletter as well.]]></summary>
-        <author>
-            <name>Lee Meyer</name>
         </author>
     </entry>
 </feed>
