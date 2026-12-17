@@ -12,6 +12,16 @@
       "siteUrl": "https://css-tricks.com",
       "articles": [
         {
+          "id": "https://css-tricks.com/?p=398716",
+          "author": "Lee Meyer",
+          "description": "A choose-your-own story that's as personal — or technical — as you want.\nRemixable Scrollytelling With Animation Timelines originally handwritten and published with love on CSS-Tricks. You should really get the newsletter as well.",
+          "link": "https://css-tricks.com/scrollytelling-css-animation-timelines/",
+          "publishedOn": "2026-12-16T15:12:41.000Z",
+          "wordCount": 6131,
+          "title": "Remixable Scrollytelling With Animation Timelines",
+          "imageUrl": "https://css-tricks.com/wp-content/uploads/2026/12/scrollytwelling-remix.png"
+        },
+        {
           "id": "https://css-tricks.com/?page_id=399644",
           "author": "Daniel Schwarz",
           "description": "The frame-sizing CSS property makes the horizontal or vertical size of an <iframe< that of its embedded document.\nframe-sizing originally handwritten and published with love on CSS-Tricks. You should really get the newsletter as well.",
@@ -327,36 +337,6 @@
             "type": "image/png"
           },
           "imageUrl": "http://archive.smashing.media/assets/344dbf88-fdf9-42bb-adb4-46f01eedd629/a6b9bd64-491c-4be4-bb3e-0295fea6f0c6/dec-19-dear-moon-merry-christmas-preview-opt.png"
-        },
-        {
-          "id": "https://smashingmagazine.com/2026/11/online-smashingconf-ai-2027/",
-          "author": "hello@smashingmagazine.com (Iris Lješnjanin)",
-          "description": "Roll up your sleeves! Meet shiny new [AI 2027 Conference](https://smashingconf.com/ai-2027-conference), a friendly online conference on AI-ready design systems, AI + Figma and AI design patterns. What to expect in 2027 and where teams are getting AI right. [Jump to tickets.](https://smashingconf.com/ai-2027-conference/registration)",
-          "link": "https://smashingmagazine.com/2026/11/online-smashingconf-ai-2027/",
-          "publishedOn": "2026-11-17T12:00:00.000Z",
-          "wordCount": 4651,
-          "title": "Meet AI 2027 Conference (Dec 1)",
-          "enclosure": {
-            "url": "http://files.smashing.media/articles/ai-conf/ai-conf-powered-by.png",
-            "length": "0",
-            "type": "image/png"
-          },
-          "imageUrl": "http://files.smashing.media/articles/ai-conf/ai-conf-powered-by.png"
-        },
-        {
-          "id": "https://smashingmagazine.com/2026/11/ai-sped-up-build-how-can-accessibility-testing-keep-up/",
-          "author": "hello@smashingmagazine.com (Andrew Chung)",
-          "description": "AI has sped up how teams design and build, but quality assurance (QA) testing hasn’t kept pace, and the web may be getting less accessible. Drawing on new research, Andrew Chung explains what separates the teams whose accessibility efforts are keeping up, and how to embed human judgment into AI-enabled workflows without slowing delivery.",
-          "link": "https://smashingmagazine.com/2026/11/ai-sped-up-build-how-can-accessibility-testing-keep-up/",
-          "publishedOn": "2026-11-17T08:00:00.000Z",
-          "wordCount": 4437,
-          "title": "AI Sped Up The Build: How Can Accessibility Testing Keep Up?",
-          "enclosure": {
-            "url": "http://files.smashing.media/articles/ai-sped-up-build-how-can-accessibility-testing-keep-up/ai-sped-up-build-how-can-accessibility-testing-keep-up.jpg",
-            "length": "0",
-            "type": "image/jpg"
-          },
-          "imageUrl": "http://files.smashing.media/articles/ai-sped-up-build-how-can-accessibility-testing-keep-up/ai-sped-up-build-how-can-accessibility-testing-keep-up.jpg"
         }
       ]
     },
@@ -365,6 +345,26 @@
       "feedUrl": "https://www.freecodecamp.org/news/rss/",
       "siteUrl": "https://www.freecodecamp.org/news/",
       "articles": [
+        {
+          "id": "6b23095a5001b2ba89367ac6",
+          "author": "Naomi Carrigan",
+          "description": "Contributor Cohorts are freeCodeCamp's new program for people who want to start contributing to our codebase, and eventually grow into long-term collaborators. Over 12 weeks, you'll get comfortable wi",
+          "link": "https://www.freecodecamp.org/news/introducing-contributor-cohorts/",
+          "publishedOn": "2026-12-16T21:57:46.000Z",
+          "wordCount": 2137,
+          "title": "Introducing Contributor Cohorts",
+          "imageUrl": "https://cdn.hashnode.com/uploads/covers/5e1e335a7a1d3fcc59028c64/46898fc4-ff48-4c65-8419-bd226cb8886c.png"
+        },
+        {
+          "id": "6b22b92c6568701749794ad4",
+          "author": "Beau Carnes",
+          "description": "RSA-2048 protects a large part of the internet, and its security depends on integer factorization: multiplying two large prime numbers is easy, but factoring their 617-digit product back into those pr",
+          "link": "https://www.freecodecamp.org/news/what-happens-when-rsa-encryption-actually-breaks/",
+          "publishedOn": "2026-12-16T16:15:40.000Z",
+          "wordCount": 1580,
+          "title": "What Happens When RSA Encryption Actually Breaks",
+          "imageUrl": "https://i.ytimg.com/vi/paUPGVfRgb4/maxresdefault.jpg"
+        },
         {
           "id": "6b21921bbf48f6d0600fc926",
           "author": "Rohit Lakhotia",
@@ -744,26 +744,6 @@
           "wordCount": 1662,
           "title": "Learn Data Structures and Algorithms in Python with Visualizations",
           "imageUrl": "https://i.ytimg.com/vi/ybe6EGe_wjo/maxresdefault.jpg"
-        },
-        {
-          "id": "6afba1044c9d975934925ee6",
-          "author": "Samuel Tosin",
-          "description": "Therapy progress notes are written records of what happened during a therapy session. They may include what a client said, what the therapist observed, the topics discussed, and plans for the next ses",
-          "link": "https://www.freecodecamp.org/news/build-nlp-pipeline-python-therapy-notes/",
-          "publishedOn": "2026-11-17T00:34:12.000Z",
-          "wordCount": 7958,
-          "title": "How to Build an NLP Pipeline in Python to Analyze Therapy Progress Notes",
-          "imageUrl": "https://cdn.hashnode.com/uploads/covers/5fc16e412cae9c5b190b6cdd/2573405d-995c-4738-862d-0fadc243446c.png"
-        },
-        {
-          "id": "6afb9d63e1e477f325473f68",
-          "author": "David Aniebo",
-          "description": "Most translation features work the same way. The user types text, your app sends it to a translation API, and the API sends a translation back. That works, but every request adds cost and latency, and",
-          "link": "https://www.freecodecamp.org/news/how-to-build-a-translator-with-chrome-s-built-in-ai/",
-          "publishedOn": "2026-11-17T00:18:42.000Z",
-          "wordCount": 8170,
-          "title": "How to Build a Translator with Chrome’s Built-In AI",
-          "imageUrl": "https://cdn.hashnode.com/uploads/covers/5fc16e412cae9c5b190b6cdd/1d251ce9-4e88-476b-9a54-0face0578c19.png"
         }
       ]
     }
