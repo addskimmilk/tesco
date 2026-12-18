@@ -2,10 +2,20 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
     <id>https://addskimmilk.github.io/tesco/index.html</id>
     <title>osmos::feed</title>
-    <updated>2026-12-17T03:49:44.374Z</updated>
+    <updated>2026-12-18T03:04:09.441Z</updated>
     <generator>osmosfeed 1.15.1</generator>
     <link rel="alternate" href="https://addskimmilk.github.io/tesco/index.html"/>
     <link rel="self" href="https://addskimmilk.github.io/tesco/feed.atom"/>
+    <entry>
+        <title type="html"><![CDATA[The Accessibility Debt Of Vibe Coding]]></title>
+        <id>https://smashingmagazine.com/2026/12/accessibility-debt-vibe-coding/</id>
+        <link href="https://smashingmagazine.com/2026/12/accessibility-debt-vibe-coding/"/>
+        <updated>2026-12-17T08:00:00.000Z</updated>
+        <summary type="html"><![CDATA[As vibe coding speeds up development, accessibility debt can quickly pile up. Learn why AI tools reproduce inaccessible design patterns, what automated testing can and can’t detect, and how to build accessibility into every stage of your workflow.]]></summary>
+        <author>
+            <name>hello@smashingmagazine.com (Eleanor Hecks)</name>
+        </author>
+    </entry>
     <entry>
         <title type="html"><![CDATA[Introducing Contributor Cohorts]]></title>
         <id>6b23095a5001b2ba89367ac6</id>
@@ -706,17 +716,6 @@ scroll-state() originally handwritten and published with love on CSS-Tricks. You
         <summary type="html"><![CDATA[Data structures such as arrays, linked lists, stacks, queues, hash tables, trees, heaps, and graphs determine how a program stores data and how fast it can search, insert, and remove items. Big O nota]]></summary>
         <author>
             <name>Beau Carnes</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[When Everything Has Changed, What Do We Do Next?]]></title>
-        <id>https://css-tricks.com/?p=398054</id>
-        <link href="https://css-tricks.com/when-everything-has-changed/"/>
-        <updated>2026-11-18T14:55:21.000Z</updated>
-        <summary type="html"><![CDATA[It’s been a… year, huh? I think the most common emoji I’ve seen this year is “Face with Bags Under Eyes” (🫩) and that says a lot. One thing is for sure: the industry we make a living in is …
-When Everything Has Changed, What Do We Do Next? originally handwritten and published with love on CSS-Tricks. You should really get the newsletter as well.]]></summary>
-        <author>
-            <name>Andy Bell</name>
         </author>
     </entry>
 </feed>
