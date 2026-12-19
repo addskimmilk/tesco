@@ -220,16 +220,6 @@
           "wordCount": 2484,
           "title": "Andy Clarke answers six questions about Standout Designs for the Web",
           "imageUrl": "https://css-tricks.com/wp-content/uploads/2026/10/standout-design-thumbmnail.png"
-        },
-        {
-          "id": "https://css-tricks.com/?page_id=397984",
-          "author": "John Rhea",
-          "description": "The CSS scroll-state() query, surprisingly, has nothing to do with whether you’re doom-scrolling in a state of existential dread. It does, however, allow you to change the CSS used based on scrolling behavior.\nscroll-state() originally handwritten and published with love on CSS-Tricks. You should really get the newsletter as well.",
-          "link": "https://css-tricks.com/almanac/functions/s/scroll-state/",
-          "publishedOn": "2026-11-19T14:57:54.000Z",
-          "wordCount": 3935,
-          "title": "scroll-state()",
-          "imageUrl": "https://css-tricks.com/wp-content/uploads/2026/11/css-tricks-gradient-logo-default.webp"
         }
       ]
     },
@@ -350,6 +340,16 @@
       "feedUrl": "https://www.freecodecamp.org/news/rss/",
       "siteUrl": "https://www.freecodecamp.org/news/",
       "articles": [
+        {
+          "id": "6b248ccd6d7e2be42de2b9ab",
+          "author": "Vikrant Bhalodia",
+          "description": "A workflow that runs successfully during testing can behave quite differently when you schedule it to run every day. An external API might stop responding, an authentication token might expire, or a s",
+          "link": "https://www.freecodecamp.org/news/n8n-error-handling-and-retries/",
+          "publishedOn": "2026-12-18T01:30:53.000Z",
+          "wordCount": 12674,
+          "title": "How to Handle Errors and Retries in n8n Workflows",
+          "imageUrl": "https://cdn.hashnode.com/uploads/covers/5e135008490269cb3022acbf/5ca3b15a-d21e-4a81-ac82-d899ba9c4ba1.png"
+        },
         {
           "id": "6b23095a5001b2ba89367ac6",
           "author": "Naomi Carrigan",
@@ -739,16 +739,6 @@
           "wordCount": 8036,
           "title": "How to Build a Browser-Based PDF Password Protector Using JavaScript",
           "imageUrl": "https://cdn.hashnode.com/uploads/covers/5e1e335a7a1d3fcc59028c64/3ad5640f-31b1-412d-a20c-d1180ae363f2.png"
-        },
-        {
-          "id": "6afdc8c04e123f818c6a048e",
-          "author": "Beau Carnes",
-          "description": "Data structures such as arrays, linked lists, stacks, queues, hash tables, trees, heaps, and graphs determine how a program stores data and how fast it can search, insert, and remove items. Big O nota",
-          "link": "https://www.freecodecamp.org/news/learn-data-structures-and-algorithms-in-python-with-visualizations/",
-          "publishedOn": "2026-11-18T15:48:16.000Z",
-          "wordCount": 1662,
-          "title": "Learn Data Structures and Algorithms in Python with Visualizations",
-          "imageUrl": "https://i.ytimg.com/vi/ybe6EGe_wjo/maxresdefault.jpg"
         }
       ]
     }

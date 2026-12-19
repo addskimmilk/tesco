@@ -2,10 +2,20 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
     <id>https://addskimmilk.github.io/tesco/index.html</id>
     <title>osmos::feed</title>
-    <updated>2026-12-18T03:04:09.441Z</updated>
+    <updated>2026-12-19T02:59:01.725Z</updated>
     <generator>osmosfeed 1.15.1</generator>
     <link rel="alternate" href="https://addskimmilk.github.io/tesco/index.html"/>
     <link rel="self" href="https://addskimmilk.github.io/tesco/feed.atom"/>
+    <entry>
+        <title type="html"><![CDATA[How to Handle Errors and Retries in n8n Workflows]]></title>
+        <id>6b248ccd6d7e2be42de2b9ab</id>
+        <link href="https://www.freecodecamp.org/news/n8n-error-handling-and-retries/"/>
+        <updated>2026-12-18T01:30:53.000Z</updated>
+        <summary type="html"><![CDATA[A workflow that runs successfully during testing can behave quite differently when you schedule it to run every day. An external API might stop responding, an authentication token might expire, or a s]]></summary>
+        <author>
+            <name>Vikrant Bhalodia</name>
+        </author>
+    </entry>
     <entry>
         <title type="html"><![CDATA[The Accessibility Debt Of Vibe Coding]]></title>
         <id>https://smashingmagazine.com/2026/12/accessibility-debt-vibe-coding/</id>
@@ -695,27 +705,6 @@ Andy Clarke answers six questions about Standout Designs for the Web originally 
         <summary type="html"><![CDATA[Contracts, invoices, medical reports, and scanned ID cards are often converted to PDF files. And if one of them ends up in the wrong inbox or on a shared drive, anyone can open it. Adding a password f]]></summary>
         <author>
             <name>Bhavin Sheth</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[scroll-state()]]></title>
-        <id>https://css-tricks.com/?page_id=397984</id>
-        <link href="https://css-tricks.com/almanac/functions/s/scroll-state/"/>
-        <updated>2026-11-19T14:57:54.000Z</updated>
-        <summary type="html"><![CDATA[The CSS scroll-state() query, surprisingly, has nothing to do with whether you’re doom-scrolling in a state of existential dread. It does, however, allow you to change the CSS used based on scrolling behavior.
-scroll-state() originally handwritten and published with love on CSS-Tricks. You should really get the newsletter as well.]]></summary>
-        <author>
-            <name>John Rhea</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Learn Data Structures and Algorithms in Python with Visualizations]]></title>
-        <id>6afdc8c04e123f818c6a048e</id>
-        <link href="https://www.freecodecamp.org/news/learn-data-structures-and-algorithms-in-python-with-visualizations/"/>
-        <updated>2026-11-18T15:48:16.000Z</updated>
-        <summary type="html"><![CDATA[Data structures such as arrays, linked lists, stacks, queues, hash tables, trees, heaps, and graphs determine how a program stores data and how fast it can search, insert, and remove items. Big O nota]]></summary>
-        <author>
-            <name>Beau Carnes</name>
         </author>
     </entry>
 </feed>
