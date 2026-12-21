@@ -719,16 +719,6 @@
           "wordCount": 2407,
           "title": "AI Network Firewalls for Enterprise Security Architecture",
           "imageUrl": "https://cdn.hashnode.com/uploads/covers/5e1e335a7a1d3fcc59028c64/a1dcbb09-9eb5-4c61-99c3-3da86dd82dea.png"
-        },
-        {
-          "id": "6b009404336f5868385eb26f",
-          "author": "Chosen Vincent",
-          "description": "When an API releases a new version, every developer using it has to update their code. If they only get a changelog entry that says “pagination now uses cursors,” then they’ll have to figure things ou",
-          "link": "https://www.freecodecamp.org/news/how-to-write-an-api-migration-guide/",
-          "publishedOn": "2026-11-20T18:40:04.000Z",
-          "wordCount": 5874,
-          "title": "How to Write an API Migration Guide (With a Real Example)",
-          "imageUrl": "https://cdn.hashnode.com/uploads/covers/5e1e335a7a1d3fcc59028c64/47f2ef1a-31ff-4032-9f99-f98e293f7d92.png"
         }
       ]
     }
