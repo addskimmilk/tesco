@@ -2,10 +2,30 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
     <id>https://addskimmilk.github.io/tesco/index.html</id>
     <title>osmos::feed</title>
-    <updated>2026-12-21T02:59:36.235Z</updated>
+    <updated>2026-12-22T04:45:34.329Z</updated>
     <generator>osmosfeed 1.15.1</generator>
     <link rel="alternate" href="https://addskimmilk.github.io/tesco/index.html"/>
     <link rel="self" href="https://addskimmilk.github.io/tesco/feed.atom"/>
+    <entry>
+        <title type="html"><![CDATA[How to Build a Typosquatting Checker for Your Domain in Python]]></title>
+        <id>6b29de3858e6c952daccef9c</id>
+        <link href="https://www.freecodecamp.org/news/build-a-typosquatting-checker-in-python/"/>
+        <updated>2026-12-22T02:19:35.000Z</updated>
+        <summary type="html"><![CDATA[In May 2026, the FBI published a list of 36 fake domains made to look like the official FIFA World Cup sites. Some used a different ending, like fifa.click. Others added a word, like jobs-fifa.com. If]]></summary>
+        <author>
+            <name>Furqan Ashraf</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[How to Add Picture-in-Picture to a Flutter Video Call on Android and iOS]]></title>
+        <id>6b2891c51d2570aa85636085</id>
+        <link href="https://www.freecodecamp.org/news/how-to-add-picture-in-picture-to-a-flutter-video-call-on-android-and-ios/"/>
+        <updated>2026-12-21T02:41:09.000Z</updated>
+        <summary type="html"><![CDATA[Picture-in-picture (PiP) lets users keep watching a video call in a small floating window when they switch to another app. It's a modern feature that people have come to expect in any Android or iOS a]]></summary>
+        <author>
+            <name>Justice Nwogu</name>
+        </author>
+    </entry>
     <entry>
         <title type="html"><![CDATA[Socket.IO From Fundamentals to Production: Build Scalable Real-Time Systems with Node.js]]></title>
         <id>6b25ab816a5fc754e8bf3202</id>
@@ -671,18 +691,6 @@ Using Fallbacks for a Robust Front-End originally handwritten and published with
 This is an archive of written articles about web development, web design, and web accessibility that once existed on the World Wide Web and which would otherwise be lost to 
 …
 Dev Material Archive originally handwritten and published with love on CSS-Tricks. You should really get the newsletter as well.]]></summary>
-        <author>
-            <name>Geoff Graham</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Andy Clarke answers six questions about Standout Designs for the Web]]></title>
-        <id>https://css-tricks.com/?p=397535</id>
-        <link href="https://css-tricks.com/andy-clarke-standout-designs-for-the-web-interview/"/>
-        <updated>2026-11-20T15:03:47.000Z</updated>
-        <summary type="html"><![CDATA[Web designer, author, and Stuff & Nonsense founder Andy Clarke has released Standout Designs for the Web, a new e-book that encourages designers to move beyond familiar templates and conventional layouts to create more personality-driven websites.
-The book draws …
-Andy Clarke answers six questions about Standout Designs for the Web originally handwritten and published with love on CSS-Tricks. You should really get the newsletter as well.]]></summary>
         <author>
             <name>Geoff Graham</name>
         </author>
