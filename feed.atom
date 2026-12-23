@@ -2,10 +2,31 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
     <id>https://addskimmilk.github.io/tesco/index.html</id>
     <title>osmos::feed</title>
-    <updated>2026-12-22T04:45:34.329Z</updated>
+    <updated>2026-12-23T03:56:28.755Z</updated>
     <generator>osmosfeed 1.15.1</generator>
     <link rel="alternate" href="https://addskimmilk.github.io/tesco/index.html"/>
     <link rel="self" href="https://addskimmilk.github.io/tesco/feed.atom"/>
+    <entry>
+        <title type="html"><![CDATA[What’s !important Newsletter #24]]></title>
+        <id>https://css-tricks.com/?post_type=newsletters&amp;p=399925</id>
+        <link href="https://css-tricks.com/newsletter/whats-important-24/"/>
+        <updated>2026-12-22T15:29:10.000Z</updated>
+        <summary type="html"><![CDATA[This is it — the last issue of the year! Honestly, I’m surprised at the amount of CSS content out there at this time of year. Like the last issue, this one is absolutely packed. What a great way to close out 2026!
+What’s !important Newsletter #24 originally handwritten and published with love on CSS-Tricks. You should really get the newsletter as well.]]></summary>
+        <author>
+            <name>Geoff Graham</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Designing AI Recommendations Users Can Own]]></title>
+        <id>https://smashingmagazine.com/2026/12/designing-ai-recommendations-users-can-own/</id>
+        <link href="https://smashingmagazine.com/2026/12/designing-ai-recommendations-users-can-own/"/>
+        <updated>2026-12-22T13:00:00.000Z</updated>
+        <summary type="html"><![CDATA[AI recommendations work best when the interface gives people what they need to make informed decisions and take ownership of their next steps. This article introduces a five-question diagnostic that helps UX practitioners design decision support around evidence, assumptions, impacts, controls, and rationales.]]></summary>
+        <author>
+            <name>hello@smashingmagazine.com (Victor Yocco)</name>
+        </author>
+    </entry>
     <entry>
         <title type="html"><![CDATA[How to Build a Typosquatting Checker for Your Domain in Python]]></title>
         <id>6b29de3858e6c952daccef9c</id>
@@ -637,60 +658,6 @@ Style Queries as Conditional Modifiers originally handwritten and published with
         <updated>2026-11-23T19:33:31.000Z</updated>
         <summary type="html"><![CDATA[Black Friday. Not a happy-sounding name, but…deals, you know? Geoff already put a Black Friday 2026 Deals post together almost two weeks ago, but I always do a last-minute sweep for things to put in the newsletter, so before we get into it, I’ll link to a few deals that I saw while scanning my go-to blogs. Enjoy!
 What’s !important Newsletter #22 originally handwritten and published with love on CSS-Tricks. You should really get the newsletter as well.]]></summary>
-        <author>
-            <name>Geoff Graham</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[How to Use the GitHub CLI with GitHub Actions]]></title>
-        <id>6b04590fe116d564954b31ad</id>
-        <link href="https://www.freecodecamp.org/news/how-to-use-the-github-cli-with-github-actions/"/>
-        <updated>2026-11-23T15:17:35.000Z</updated>
-        <summary type="html"><![CDATA[GitHub CLI is a command-line tool that lets you manage GitHub's web features right in your local terminal. You can manage repositories, issues, pull requests, and automation workflows without needing]]></summary>
-        <author>
-            <name>Rajdeep Singh</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[How to Standardize MLOps Reporting and Evaluation using an Open Source Python Package]]></title>
-        <id>6b04581bc6f7393e301ba3cd</id>
-        <link href="https://www.freecodecamp.org/news/how-to-standardize-mlops-reporting-and-evaluation-using-an-open-source-python-package/"/>
-        <updated>2026-11-23T15:13:31.000Z</updated>
-        <summary type="html"><![CDATA[Working on machine learning projects in production can be a bit challenging. If you've built models in real-world environments, you know how quickly things get complicated once you step outside the cl]]></summary>
-        <author>
-            <name>Chidiebere Njoku</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[AI Network Firewalls for Enterprise Security Architecture]]></title>
-        <id>6b0457f1f1e50f6d0a06ec3f</id>
-        <link href="https://www.freecodecamp.org/news/ai-network-firewalls-for-enterprise-security-architecture/"/>
-        <updated>2026-11-23T15:12:49.000Z</updated>
-        <summary type="html"><![CDATA[Enterprise AI traffic is hard to secure because security-relevant information is often inside an otherwise legitimate connection. A developer can send source code to a coding assistant over HTTPS. An]]></summary>
-        <author>
-            <name>Manish Shivanandhan</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Using Fallbacks for a Robust Front-End]]></title>
-        <id>https://css-tricks.com/?p=396490</id>
-        <link href="https://css-tricks.com/using-frontend-fallbacks/"/>
-        <updated>2026-11-23T14:21:44.000Z</updated>
-        <summary type="html"><![CDATA[It’s important to use fallbacks to build a robust front end, either to quietly and discreetly avoid the error or to communicate it to our users.
-Using Fallbacks for a Robust Front-End originally handwritten and published with love on CSS-Tricks. You should really get the newsletter as well.]]></summary>
-        <author>
-            <name>Steve Frenzel</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Dev Material Archive]]></title>
-        <id>https://css-tricks.com/?p=398239</id>
-        <link href="https://css-tricks.com/dev-material-archive/"/>
-        <updated>2026-11-23T14:18:50.000Z</updated>
-        <summary type="html"><![CDATA[A new resource resurrecting lost web-dev articles and posts:
-This is an archive of written articles about web development, web design, and web accessibility that once existed on the World Wide Web and which would otherwise be lost to 
-…
-Dev Material Archive originally handwritten and published with love on CSS-Tricks. You should really get the newsletter as well.]]></summary>
         <author>
             <name>Geoff Graham</name>
         </author>
