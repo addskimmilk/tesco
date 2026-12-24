@@ -336,6 +336,16 @@
       "siteUrl": "https://www.freecodecamp.org/news/",
       "articles": [
         {
+          "id": "6b2ae0594a25356ad14e592c",
+          "author": "Tapas Adhikary",
+          "description": "AI coding agents are changing how developers build software. We can ask an agent to build a feature, refactor a component, fix a bug, or even build an entire application. The agent reads the codebase,",
+          "link": "https://www.freecodecamp.org/news/how-typescript-7-1-makes-coding-agents-smarter/",
+          "publishedOn": "2026-12-22T20:40:57.000Z",
+          "wordCount": 5337,
+          "title": "How TypeScript 7.1 Makes Coding Agents Smarter",
+          "imageUrl": "https://cdn.hashnode.com/uploads/covers/5e1e335a7a1d3fcc59028c64/3b9f2173-ee5c-4128-8105-317bacedbea9.png"
+        },
+        {
           "id": "6b29de3858e6c952daccef9c",
           "author": "Furqan Ashraf",
           "description": "In May 2026, the FBI published a list of 36 fake domains made to look like the official FIFA World Cup sites. Some used a different ending, like fifa.click. Others added a word, like jobs-fifa.com. If",
@@ -694,16 +704,6 @@
           "wordCount": 4948,
           "title": "How Phishing Attacks Actually Work (And How Developers Can Spot Them)",
           "imageUrl": "https://cdn.hashnode.com/uploads/covers/5e1e335a7a1d3fcc59028c64/cb02608a-4ac9-48f2-8d81-5c5684ab9892.png"
-        },
-        {
-          "id": "6b05b3498a6cb0ff981c0f3f",
-          "author": "Beau Carnes",
-          "description": "The Microsoft Azure AI Fundamentals (AI-901) is an entry-level certification that covers AI concepts, Microsoft Foundry, and a set of Azure AI services. It replaces the AI-900, and its exam guide is o",
-          "link": "https://www.freecodecamp.org/news/pass-the-microsoft-azure-ai-fundamentals-ai-901-certification-exam/",
-          "publishedOn": "2026-11-24T15:54:49.000Z",
-          "wordCount": 1588,
-          "title": "Pass the Microsoft Azure AI Fundamentals (AI-901) Certification Exam",
-          "imageUrl": "https://i.ytimg.com/vi/rCx4SCd4N-s/maxresdefault.jpg"
         }
       ]
     }
