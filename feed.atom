@@ -2,10 +2,50 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
     <id>https://addskimmilk.github.io/tesco/index.html</id>
     <title>osmos::feed</title>
-    <updated>2026-12-24T03:59:37.843Z</updated>
+    <updated>2026-12-25T03:46:12.769Z</updated>
     <generator>osmosfeed 1.15.1</generator>
     <link rel="alternate" href="https://addskimmilk.github.io/tesco/index.html"/>
     <link rel="self" href="https://addskimmilk.github.io/tesco/feed.atom"/>
+    <entry>
+        <title type="html"><![CDATA[How to Build a Cheap Personal VPN on AWS Lightsail or EC2 with WireGuard]]></title>
+        <id>6b2c6067e58fc2765899ca67</id>
+        <link href="https://www.freecodecamp.org/news/how-to-build-a-cheap-personal-vpn-on-aws-lightsail-or-ec2-with-wireguard/"/>
+        <updated>2026-12-23T23:59:35.000Z</updated>
+        <summary type="html"><![CDATA[Public Wi-Fi is convenient, but it can be a little risky, too. Hotels, airports, and cafés share the same problem: you don't know who's on the network or who runs it. A virtual private network (VPN) h]]></summary>
+        <author>
+            <name>Samuel Emediong Thomas</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Christmas presents from the freeCodeCamp community to help you crush it in 2027]]></title>
+        <id>6b2c1e10ef42b1c6f752348b</id>
+        <link href="https://www.freecodecamp.org/news/christmas-presents-from-the-freecodecamp-community-to-help-you-crush-it-in-2027/"/>
+        <updated>2026-12-23T19:16:32.000Z</updated>
+        <summary type="html"><![CDATA[The freeCodeCamp community has built SO MUCH this year. I'm proud to announce the following MAJOR improvements to freeCodeCamp. Improvement #1: We just launched the world's first ever FREE Spanish, En]]></summary>
+        <author>
+            <name>Quincy Larson</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[How to Dockerize a MERN E-Commerce Microservices App Using Docker, Docker Compose, and Nginx]]></title>
+        <id>6b2bf0fe0552885c902b726d</id>
+        <link href="https://www.freecodecamp.org/news/how-to-dockerize-a-mern-e-commerce-microservices-app/"/>
+        <updated>2026-12-23T16:04:14.000Z</updated>
+        <summary type="html"><![CDATA[A microservices architecture, often just simply called microservices, is a popular approach to building applications. It breaks down a large system into small, independent services, each designed to d]]></summary>
+        <author>
+            <name>Taiwo Adefowope Shobo</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[How to Become a Design Engineer: A Beginner's Guide]]></title>
+        <id>6b2befd7bcf9424891421598</id>
+        <link href="https://www.freecodecamp.org/news/how-to-become-a-design-engineer-beginners-guide/"/>
+        <updated>2026-12-23T15:59:19.000Z</updated>
+        <summary type="html"><![CDATA[I've been a design engineer for a long time. It's what I was doing before the term was even coined. I didn't know this job existed back in 2016 when I got started, I've always just enjoyed creating be]]></summary>
+        <author>
+            <name>Manu Arora</name>
+        </author>
+    </entry>
     <entry>
         <title type="html"><![CDATA[How TypeScript 7.1 Makes Coding Agents Smarter]]></title>
         <id>6b2ae0594a25356ad14e592c</id>
@@ -606,60 +646,6 @@ Using light-dark() without getting caught out originally handwritten and publish
         <summary type="html"><![CDATA[When you're learning AWS, Amazon S3 is one of the services you're likely to come across early. Storage is one of the core components of cloud computing, and S3 makes it easy to store and manage files]]></summary>
         <author>
             <name>Ijeoma Igboagu</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[RSS Club: Preview Art-Directed Scrollytelling Article]]></title>
-        <id>https://css-tricks.com/?p=398743</id>
-        <link href="https://css-tricks.com/rss-club-preview-art-directed-scrollytelling-article/"/>
-        <updated>2026-11-25T15:32:42.000Z</updated>
-        <summary type="html"><![CDATA[Hey folks! I’m just so dang excited about this little project I’m working on with long-time author Lee Meyer that I had to share it with you before it goes out.
-We’re going full 2013-meets-2026 with an art-directed piece that …
-RSS Club: Preview Art-Directed Scrollytelling Article originally handwritten and published with love on CSS-Tricks. You should really get the newsletter as well.]]></summary>
-        <author>
-            <name>Geoff Graham</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Style Queries as Conditional Modifiers]]></title>
-        <id>https://css-tricks.com/?p=398126</id>
-        <link href="https://css-tricks.com/css-style-queries-as-conditional-modifiers/"/>
-        <updated>2026-11-25T14:06:34.000Z</updated>
-        <summary type="html"><![CDATA[Where style queries shine is when the condition and the styles need to live in different places, or when one condition needs to affect several things at once: components that keep working, and adapt sensibly, no matter where they end up.
-Style Queries as Conditional Modifiers originally handwritten and published with love on CSS-Tricks. You should really get the newsletter as well.]]></summary>
-        <author>
-            <name>Kevin Powell</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[How to Set Up and Customize Light and Dark Mode in shadcn with Next.js]]></title>
-        <id>6b06284b7f6906157677974a</id>
-        <link href="https://www.freecodecamp.org/news/how-to-set-up-and-customize-light-and-dark-mode-in-shadcn-with-next-js/"/>
-        <updated>2026-11-25T00:14:03.000Z</updated>
-        <summary type="html"><![CDATA[If you've created a Next.js project with shadcn/ui recently, there's a good chance dark mode is already set up. I noticed this while looking through a fresh project. I opened app/globals.css expecting]]></summary>
-        <author>
-            <name>Ajay Patel</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[How Phishing Attacks Actually Work (And How Developers Can Spot Them)]]></title>
-        <id>6b061084d3cd7eb63b3e05fa</id>
-        <link href="https://www.freecodecamp.org/news/how-phishing-attacks-work/"/>
-        <updated>2026-11-24T22:32:36.000Z</updated>
-        <summary type="html"><![CDATA[Phishing attacks are getting harder to recognize. And no, it isn't just because hackers have become better at hiding spelling mistakes. Some phishing emails now look almost identical to genuine securi]]></summary>
-        <author>
-            <name>Reetain Raina</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[What’s !important Newsletter #22]]></title>
-        <id>https://css-tricks.com/?post_type=newsletters&amp;p=398637</id>
-        <link href="https://css-tricks.com/newsletter/whats-important-22/"/>
-        <updated>2026-11-23T19:33:31.000Z</updated>
-        <summary type="html"><![CDATA[Black Friday. Not a happy-sounding name, but…deals, you know? Geoff already put a Black Friday 2026 Deals post together almost two weeks ago, but I always do a last-minute sweep for things to put in the newsletter, so before we get into it, I’ll link to a few deals that I saw while scanning my go-to blogs. Enjoy!
-What’s !important Newsletter #22 originally handwritten and published with love on CSS-Tricks. You should really get the newsletter as well.]]></summary>
-        <author>
-            <name>Geoff Graham</name>
         </author>
     </entry>
 </feed>
