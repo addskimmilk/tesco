@@ -2,10 +2,20 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
     <id>https://addskimmilk.github.io/tesco/index.html</id>
     <title>osmos::feed</title>
-    <updated>2026-12-25T03:46:12.769Z</updated>
+    <updated>2026-12-26T03:44:14.827Z</updated>
     <generator>osmosfeed 1.15.1</generator>
     <link rel="alternate" href="https://addskimmilk.github.io/tesco/index.html"/>
     <link rel="self" href="https://addskimmilk.github.io/tesco/feed.atom"/>
+    <entry>
+        <title type="html"><![CDATA[freeCodeCamp's Top Open Source Contributors of 2026]]></title>
+        <id>6b2d6b175ae0025b01616f2d</id>
+        <link href="https://www.freecodecamp.org/news/freecodecamp-s-top-open-source-contributors-of-2026/"/>
+        <updated>2026-12-24T18:57:26.000Z</updated>
+        <summary type="html"><![CDATA[2026 has been a super productive year for the global freeCodeCamp community. As we enter our 13th year as a community, we’re firing on all cylinders. We're getting more done than ever so we can help e]]></summary>
+        <author>
+            <name>Naomi Carrigan</name>
+        </author>
+    </entry>
     <entry>
         <title type="html"><![CDATA[How to Build a Cheap Personal VPN on AWS Lightsail or EC2 with WireGuard]]></title>
         <id>6b2c6067e58fc2765899ca67</id>
@@ -626,26 +636,6 @@ CSS timeline-scope: One Scroll, Multiple Carousels originally handwritten and pu
 Using light-dark() without getting caught out originally handwritten and published with love on CSS-Tricks. You should really get the newsletter as well.]]></summary>
         <author>
             <name>Geoff Graham</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[How Wearables Can Turn Your Body Into a Dashboard]]></title>
-        <id>6b0740e9d9c19e6e465e6cbf</id>
-        <link href="https://www.freecodecamp.org/news/how-wearables-can-turn-your-body-into-a-dashboard/"/>
-        <updated>2026-11-25T20:11:21.000Z</updated>
-        <summary type="html"><![CDATA[Have you ever found yourself waking up feeling perfectly normal and then being told by your wearable app that you've slept poorly? And perhaps not only that, but somehow finding yourself starting to f]]></summary>
-        <author>
-            <name>Shradha Puri</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[How to Deploy to Amazon S3 Using GitLab CI/CD and AWS OIDC Without AWS Access Keys]]></title>
-        <id>6b073bc61949010821f01797</id>
-        <link href="https://www.freecodecamp.org/news/how-to-deploy-to-amazon-s3-using-gitlab-ci-cd-and-aws-oidc-without-aws-access-keys/"/>
-        <updated>2026-11-25T19:49:25.000Z</updated>
-        <summary type="html"><![CDATA[When you're learning AWS, Amazon S3 is one of the services you're likely to come across early. Storage is one of the core components of cloud computing, and S3 makes it easy to store and manage files]]></summary>
-        <author>
-            <name>Ijeoma Igboagu</name>
         </author>
     </entry>
 </feed>

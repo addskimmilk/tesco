@@ -296,6 +296,16 @@
       "siteUrl": "https://www.freecodecamp.org/news/",
       "articles": [
         {
+          "id": "6b2d6b175ae0025b01616f2d",
+          "author": "Naomi Carrigan",
+          "description": "2026 has been a super productive year for the global freeCodeCamp community. As we enter our 13th year as a community, we’re firing on all cylinders. We're getting more done than ever so we can help e",
+          "link": "https://www.freecodecamp.org/news/freecodecamp-s-top-open-source-contributors-of-2026/",
+          "publishedOn": "2026-12-24T18:57:26.000Z",
+          "wordCount": 4179,
+          "title": "freeCodeCamp's Top Open Source Contributors of 2026",
+          "imageUrl": "https://cdn.hashnode.com/uploads/covers/6354793a48f6ebd7a37ed09c/1b4d24c0-205a-4e24-953f-bcef8fa70196.png"
+        },
+        {
           "id": "6b2c6067e58fc2765899ca67",
           "author": "Samuel Emediong Thomas",
           "description": "Public Wi-Fi is convenient, but it can be a little risky, too. Hotels, airports, and cafés share the same problem: you don't know who's on the network or who runs it. A virtual private network (VPN) h",
@@ -664,26 +674,6 @@
           "wordCount": 16358,
           "title": "How to Build a Production-Ready Authentication & Authorization System with Angular and NestJS",
           "imageUrl": "https://cdn.hashnode.com/uploads/covers/5e1e335a7a1d3fcc59028c64/adb9ee17-68b0-475e-ab46-6e023aa1cf7d.png"
-        },
-        {
-          "id": "6b0740e9d9c19e6e465e6cbf",
-          "author": "Shradha Puri",
-          "description": "Have you ever found yourself waking up feeling perfectly normal and then being told by your wearable app that you've slept poorly? And perhaps not only that, but somehow finding yourself starting to f",
-          "link": "https://www.freecodecamp.org/news/how-wearables-can-turn-your-body-into-a-dashboard/",
-          "publishedOn": "2026-11-25T20:11:21.000Z",
-          "wordCount": 3932,
-          "title": "How Wearables Can Turn Your Body Into a Dashboard",
-          "imageUrl": "https://cdn.hashnode.com/uploads/covers/5e1e335a7a1d3fcc59028c64/6103d1de-159f-474e-9981-b1c84778c5ff.png"
-        },
-        {
-          "id": "6b073bc61949010821f01797",
-          "author": "Ijeoma Igboagu",
-          "description": "When you're learning AWS, Amazon S3 is one of the services you're likely to come across early. Storage is one of the core components of cloud computing, and S3 makes it easy to store and manage files",
-          "link": "https://www.freecodecamp.org/news/how-to-deploy-to-amazon-s3-using-gitlab-ci-cd-and-aws-oidc-without-aws-access-keys/",
-          "publishedOn": "2026-11-25T19:49:25.000Z",
-          "wordCount": 4857,
-          "title": "How to Deploy to Amazon S3 Using GitLab CI/CD and AWS OIDC Without AWS Access Keys",
-          "imageUrl": "https://cdn.hashnode.com/uploads/covers/5e1e335a7a1d3fcc59028c64/6c616b65-646a-49ca-8d72-22ce52ea4426.png"
         }
       ]
     }
