@@ -150,16 +150,6 @@
           "wordCount": 3027,
           "title": "CSS timeline-scope: One Scroll, Multiple Carousels",
           "imageUrl": "https://css-tricks.com/wp-content/uploads/2019/12/carousel-slides.png"
-        },
-        {
-          "id": "https://css-tricks.com/?p=398761",
-          "author": "Geoff Graham",
-          "description": "I honestly hadn't thought about \"getting caught\" by light-dark() — particularly when leaning heavily on it for this site — but Martin Underhill explains the user and rendering considerations, making me reflect on my choices as well.\nUsing light-dark() without getting caught out originally handwritten and published with love on CSS-Tricks. You should really get the newsletter as well.",
-          "link": "https://css-tricks.com/using-light-dark-without-getting-caught-out/",
-          "publishedOn": "2026-11-27T16:01:31.000Z",
-          "wordCount": 2448,
-          "title": "Using light-dark() without getting caught out",
-          "imageUrl": "https://css-tricks.com/wp-content/uploads/2018/12/candles-lightbulb-1024x512.png"
         }
       ]
     },
