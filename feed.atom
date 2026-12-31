@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
     <id>https://addskimmilk.github.io/tesco/index.html</id>
     <title>osmos::feed</title>
-    <updated>2026-12-30T04:01:33.239Z</updated>
+    <updated>2026-12-31T04:12:55.736Z</updated>
     <generator>osmosfeed 1.15.1</generator>
     <link rel="alternate" href="https://addskimmilk.github.io/tesco/index.html"/>
     <link rel="self" href="https://addskimmilk.github.io/tesco/feed.atom"/>
@@ -574,36 +574,6 @@ alpha() originally handwritten and published with love on CSS-Tricks. You should
         <summary type="html"><![CDATA[Healthcare data comes from various systems like electronic health records (EHRs), laboratory systems, pharmacies, medical imaging systems, and billing applications. And each system may use different d]]></summary>
         <author>
             <name>Lakshmi Mahabaleshwara</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Learn Cybersecurity for Back End Developers]]></title>
-        <id>6b0eec38d8ddb3a3496c77d9</id>
-        <link href="https://www.freecodecamp.org/news/learn-cybersecurity-for-back-end-developers/"/>
-        <updated>2026-12-01T15:48:08.000Z</updated>
-        <summary type="html"><![CDATA[STRIDE is a checklist for spotting what could go wrong in an application at design time, and the OWASP Top 10 is a shared list of the web vulnerabilities that developers most often release into live a]]></summary>
-        <author>
-            <name>Beau Carnes</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Building A Personal Cross-Browser Testing Checklist From Hard-Won Mistakes]]></title>
-        <id>https://smashingmagazine.com/2026/12/building-personal-cross-browser-testing-checklist/</id>
-        <link href="https://smashingmagazine.com/2026/12/building-personal-cross-browser-testing-checklist/"/>
-        <updated>2026-12-01T10:00:00.000Z</updated>
-        <summary type="html"><![CDATA[A practical cross-browser testing checklist covers what to test, how to automate those checks, and what teams have learned from running them on every release.]]></summary>
-        <author>
-            <name>hello@smashingmagazine.com (Naima Nasrullah)</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[How to Build a Secure Password Generator with Python]]></title>
-        <id>6b0e018d2cb66b3df319a012</id>
-        <link href="https://www.freecodecamp.org/news/how-to-build-a-secure-password-generator-with-python/"/>
-        <updated>2026-11-30T23:06:53.000Z</updated>
-        <summary type="html"><![CDATA[A while ago I decided to build a password generator just to practice some Python. I fired up the editor, put together a script with the random module, and it worked great: if you give it a length, it]]></summary>
-        <author>
-            <name>Sameer Qaiser</name>
         </author>
     </entry>
 </feed>
